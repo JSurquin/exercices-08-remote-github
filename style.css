@@ -1,0 +1,7 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; padding: 20px; background: #f9f9f9; }
+nav { display: flex; gap: 16px; margin-bottom: 24px; }
+nav a { text-decoration: none; color: #0066cc; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 800px; }
+h1 { margin-bottom: 12px; color: #222; }
